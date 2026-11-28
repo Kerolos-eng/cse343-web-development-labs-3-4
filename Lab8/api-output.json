@@ -1,0 +1,1 @@
+{"message":"Mini-Twitter REST API","endpoints":["POST /users","GET /users/:id","POST /users/:id/follow","DELETE /users/:id/follow","GET /users/:id/feed","POST /posts","GET /posts","GET /posts/:id","PUT /posts/:id","DELETE /posts/:id","POST /posts/:id/like","DELETE /posts/:id/like","GET /posts/:id/comments","POST /posts/:id/comments"]}

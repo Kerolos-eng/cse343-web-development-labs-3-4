@@ -1,0 +1,16 @@
+{
+  "name": "cse343-lab8-mini-twitter-api",
+  "version": "1.0.0",
+  "description": "CSE343 Web Development Lab 8 - Mini-Twitter REST API using Node.js and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "bash test.sh"
+  },
+  "keywords": ["nodejs", "express", "rest-api", "cse343"],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

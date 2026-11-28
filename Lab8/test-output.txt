@@ -1,0 +1,5 @@
+
+> cse343-lab8-mini-twitter-api@1.0.0 test
+> bash test.sh
+
+All Lab 8 smoke tests passed.
